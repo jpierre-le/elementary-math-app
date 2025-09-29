@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.buttons button {
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    margin: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: #e0e0e0;
+}
+
+.shape {
+    display: inline-block;
+    font-size: 3rem;
+    margin: 1rem;
+}
+
+.options {
+    margin-top: 1rem;
+}
+
+.option {
+    font-size: 2rem;
+    padding: 1.5rem 3rem;
+    margin: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+.option:hover {
+    background-color: #e0e0e0;
+}
+
+.feedback {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: #ff4136;
+}
+
+.praise {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: #0074d9;
+    z-index: 4000;
+}
+
+.praise-message {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4caf50;
+    margin: 20px 0; /* Add a margin to separate it from the question and answer buttons */
+    text-align: center;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #ff4136;
+    opacity: 0;
+    animation: flicker 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.confetti:nth-child(even) {
+    background-color: #0074d9;
+}
+
+.confetti:nth-child(3n) {
+    background-color: #2ecc40;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes flicker {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.5); /* Increase the scale for a more intense effect */
+    }
+    100% {
+        opacity: 0;
+        transform: scale(2); /* Increase the scale for a more intense effect */
+    }
+}
